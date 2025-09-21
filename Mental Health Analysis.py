@@ -6,7 +6,7 @@ import seaborn as sns
 # Setup
 sns.set(style="whitegrid")
 
-df = pd.read_csv('')
+df = pd.read_csv('data/mental_health.csv')
 
 
 # Derived metrics
